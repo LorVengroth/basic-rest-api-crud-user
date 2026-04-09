@@ -1,0 +1,17 @@
+server:
+  port: 8081
+spring:
+  jpa :
+    hibernate :
+      ddl-auto : update
+      show-sql : true
+    properties :
+      hibernate :
+        format_sql : true
+  datasource:
+    driver-class-name : org.postgresql.Driver
+    username : postgres
+    password : 369369369
+    url : jdbc:postgresql://localhost:5432/ecommerce
+  application:
+    name: project
